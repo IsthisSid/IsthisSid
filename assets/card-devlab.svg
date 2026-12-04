@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="120" viewBox="0 0 390 120" role="img" aria-label="The Dev Lab: experiments, builds and side quests. Explore projects.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#191322"/><stop offset=".55" stop-color="#09080F"/><stop offset="1" stop-color="#0d1420"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#9F76D5" stop-opacity=".28"/><stop offset="1" stop-color="#9F76D5" stop-opacity="0"/></radialGradient>
+<linearGradient id="iris" gradientUnits="userSpaceOnUse" x1="97.5" y1="0" x2="304.2" y2="0"><stop stop-color="#C4A5EE"/><stop offset=".45" stop-color="#F0C4DE"/><stop offset=".75" stop-color="#EDE5F5"/><stop offset="1" stop-color="#A9DCE0"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="389" height="119" rx="12" fill="url(#bg)" stroke="#9F76D5" stroke-opacity=".55"/>
+<ellipse cx="345" cy="30" rx="66" ry="22" transform="rotate(-14 345 30)" fill="none" stroke="#9F76D5" stroke-opacity=".3"/>
+<path fill="#C4A5EE" d="M345 22C346.44 28.56 346.44 28.56 353 30C346.44 31.44 346.44 31.44 345 38C343.56 31.44 343.56 31.44 337 30C343.56 28.56 343.56 28.56 345 22Z"/>
+<text x="22" y="42" font-family="'Cormorant Garamond',Garamond,Georgia,serif" font-style="italic" font-weight="600" font-size="27" fill="#C4A5EE">The Dev Lab</text>
+<text x="22" y="72" font-family="Jost,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="15" fill="#EDE5F5">Experiments, builds &amp; side quests.</text>
+<text x="22" y="99" font-family="ui-monospace,'Cascadia Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#A9DCE0">Explore projects ↗</text>
+</svg>
