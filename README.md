@@ -38,7 +38,7 @@ Occasionally, they even work.
 
 <p align="center">
   <a href="https://isthissid.com"><img src="assets/card-universe.svg" width="390" alt="isthissid.com: Reality is optional. Enter the universe."></a>
-  <a href="https://github.com/IsthisSid?tab=repositories"><img src="assets/card-devlab.svg" width="390" alt="The Dev Lab: experiments, builds and side quests. Explore projects."></a>
+  <a href="ARCHIVE.md"><img src="assets/card-archive.svg" width="390" alt="The Archive: where it all started. Revisit the early levels."></a>
 </p>
 
 <div align="center">

@@ -69,7 +69,7 @@ def card(name, title, line, cta, accent, label):
     (out/name).write_text(s, encoding='utf-8')
 
 card('card-universe.svg', 'isthissid.com', 'Reality is optional.', 'Enter the universe', '#F0C4DE', 'isthissid.com: Reality is optional. Enter the universe.')
-card('card-devlab.svg', 'The Dev Lab', 'Experiments, builds &amp; side quests.', 'Explore projects', '#C4A5EE', 'The Dev Lab: experiments, builds and side quests. Explore projects.')
+card('card-archive.svg', 'The Archive', 'Where it all started.', 'Revisit the early levels', '#C4A5EE', 'The Archive: where it all started. Revisit the early levels.')
 
 # divider: readable on both light and dark pages
 d = ['<svg xmlns="http://www.w3.org/2000/svg" width="840" height="24" viewBox="0 0 840 24" aria-hidden="true">',
